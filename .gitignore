@@ -1,0 +1,15 @@
+# 작업 중 임시 보관소 (폴더 내부 .gitignore 가 자신까지 제외한다)
+tmp/
+
+# python
+__pycache__/
+*.py[cod]
+
+# 생성 구조·대용량 산출물은 저장소에 넣지 않는다
+*.a3m
+runs/
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db

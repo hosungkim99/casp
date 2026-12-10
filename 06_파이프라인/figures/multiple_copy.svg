@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" font-family="NanumGothic, Helvetica, Arial, sans-serif">
+  <defs>
+    <radialGradient id="prot" cx="40%" cy="33%" r="78%">
+      <stop offset="0%" stop-color="#d3dbe6"/>
+      <stop offset="100%" stop-color="#8d9bb0"/>
+    </radialGradient>
+    <style>
+      .lig  { fill:#e8743b; stroke:#a8441a; stroke-width:2; }
+      .zn   { fill:#7b5ea7; stroke:#4e3a6e; stroke-width:2; }
+      .pname{ font-size:15px; fill:#44506280; }
+      .lbl  { font-size:13px; fill:#333; }
+      .ttl  { font-size:18px; font-weight:bold; fill:#1a1a1a; }
+      .sub  { font-size:12.5px; fill:#5f6b78; }
+      .tag  { font-size:12px; fill:#a8441a; font-weight:bold; }
+      .site { fill:none; stroke:#e8743b; stroke-width:1.5; stroke-dasharray:4 3; opacity:.55; }
+      .warn { font-size:12px; fill:#c0392b; }
+    </style>
+  </defs>
+
+  <!-- ==================== LEFT : stoichiometry = 1 ==================== -->
+  <text class="ttl" x="36" y="36">stoichiometry = 1</text>
+  <text class="sub" x="36" y="57">리간드 1개가 한 자리에 결합 · 채점 대상 1개</text>
+
+  <path d="M 118 118 C 78 138 68 198 93 243 C 118 293 183 318 243 303
+           C 298 290 338 248 333 198 C 328 146 288 108 233 103
+           C 188 99 148 103 118 118 Z"
+        fill="url(#prot)" stroke="#6b7a90" stroke-width="2"/>
+  <text class="pname" x="200" y="215" text-anchor="middle" fill="#4a5668">BFT1</text>
+  <text class="sub" x="200" y="234" text-anchor="middle">364 aa · chain A</text>
+
+  <path class="site" d="M 286 140 C 302 130 318 138 324 154 C 330 170 320 184 304 186"/>
+  <circle class="lig" cx="304" cy="160" r="15"/>
+  <text class="tag" x="346" y="157">copy 1</text>
+  <text class="sub" x="346" y="174">allosteric exosite</text>
+
+  <circle class="zn" cx="148" cy="258" r="10"/>
+  <text class="sub" x="148" y="290" text-anchor="middle">Zn (촉매부위)</text>
+
+  <line x1="440" y1="22" x2="440" y2="398" stroke="#dcdcdc" stroke-width="1"/>
+
+  <!-- ==================== RIGHT : stoichiometry = 3 ==================== -->
+  <text class="ttl" x="478" y="36">stoichiometry = 3</text>
+  <text class="sub" x="478" y="57">같은 리간드 3개가 서로 다른 세 자리에 결합 · 채점 대상 3개</text>
+
+  <path d="M 558 118 C 518 138 508 198 533 243 C 558 293 623 318 683 303
+           C 738 290 778 248 773 198 C 768 146 728 108 673 103
+           C 628 99 588 103 558 118 Z"
+        fill="url(#prot)" stroke="#6b7a90" stroke-width="2"/>
+  <text class="pname" x="640" y="262" text-anchor="middle" fill="#4a5668">BFT1</text>
+  <text class="sub" x="640" y="281" text-anchor="middle">364 aa · chain A</text>
+
+  <path class="site" d="M 726 140 C 742 130 758 138 764 154 C 770 170 760 184 744 186"/>
+  <circle class="lig" cx="744" cy="160" r="15"/>
+  <text class="tag" x="786" y="164">copy 1</text>
+
+  <path class="site" d="M 548 160 C 532 152 518 162 516 178 C 514 194 526 206 542 204"/>
+  <circle class="lig" cx="544" cy="180" r="15"/>
+  <text class="tag" x="498" y="146">copy 2</text>
+
+  <path class="site" d="M 626 306 C 620 322 630 336 646 336 C 662 336 672 324 668 308"/>
+  <circle class="lig" cx="647" cy="311" r="15"/>
+  <text class="tag" x="647" y="360" text-anchor="middle">copy 3</text>
+
+  <circle class="zn" cx="588" cy="250" r="10"/>
+  <text class="sub" x="574" y="254" text-anchor="end">Zn</text>
+
+  <!-- centroid trap -->
+  <line x1="645" y1="217" x2="744" y2="160" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="3 3" opacity=".75"/>
+  <line x1="645" y1="217" x2="544" y2="180" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="3 3" opacity=".75"/>
+  <line x1="645" y1="217" x2="647" y2="311" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="3 3" opacity=".75"/>
+  <circle cx="645" cy="217" r="5.5" fill="#c0392b"/>
+  <text class="warn" x="660" y="207">3 copy의 평균</text>
+
+  <text class="warn" x="645" y="394" text-anchor="middle">
+    세 copy를 합쳐 무게중심을 내면 결합이 전혀 없는 단백질 내부(●)가 포켓으로 잡힌다
+  </text>
+</svg>

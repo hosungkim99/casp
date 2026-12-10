@@ -1,0 +1,25 @@
+# requirements.txt — 06_파이프라인/pipelines 의 python 의존성
+#
+# 아래 4개가 핵심 환경(구조 입출력 · 클러스터링 · 스코어 집계)이다.
+# 버전을 고정하지 않은 것은 CASP17 당시 클러스터 환경(micromamba `boltz2` env)을
+# 그대로 쓴 것이고, 특정 버전에 의존하는 코드가 없기 때문이다.
+
+numpy          # 좌표·거리 계산, rank 정규화
+gemmi          # mmCIF/PDB 입출력, 대칭·엔티티 처리
+rdkit          # SMILES 파싱, 결합 차수 복원, MMFF 최소화
+matplotlib     # 그림 생성
+
+# 선택 — 아래 2개는 해당 스크립트를 돌릴 때만 필요하다.
+scipy          # stage1/5_defs_viz.py 의 spearmanr (9정의 상관 그림)
+posebusters    # boost/4c_posebusters.py — 별도 conda env 권장 (의존성 충돌)
+
+# ───────────────────────────────────────────────────────────────
+# pip 으로 설치되지 않는 외부 도구 — env_setup.sh.example 에서 경로를 지정한다.
+#
+#   gnina        도킹 스코어(CNN) · 국소 최소화   → singularity 이미지 (GNINA_SIF)
+#   p2rank       포켓 예측 독립 검증              → 실행 파일 (PRANK)
+#
+# 구조 생성 모델은 이 저장소에 포함되지 않는다 (각자 설치·실행):
+#
+#   AlphaFold3 · Boltz-2 · Protenix2   L01에서 실제로 사용
+#   OpenFold3                          수집 코드가 자동 인식하지만 L01에서는 미사용
